@@ -23,10 +23,12 @@ Kernel Panic is made for RTS Core Engine. It has not been tested in the original
 
 1. Download the **mod** and the **map** from [Releases](../../releases).
 2. Unpack the mod into your `mods` folder and the map into your `maps` folder. You should end up with
-   `mods/runaway_units` and `maps/runaway_grid`.
+   `mods/kernel_panic_mod` and `maps/kernel_panic`.
 3. Start a skirmish or multiplayer lobby, pick the map **Kernel Panic**, and turn on the mod **Kernel Panic**.
 
 The map won't start without the mod. In multiplayer, everyone needs both.
+
+**Updating from v1:** delete the old `mods/runaway_units` and `maps/runaway_grid` folders first. v2 uses new folder names.
 
 If you have FAF installed, the engine uses the same `maps` and `mods` folders as FAF. If you keep them somewhere else,
 start the engine with `--vault "<the folder with maps and mods in it>"`.
@@ -37,6 +39,10 @@ start the engine with `--vault "<the folder with maps and mods in it>"`.
 |---|---|
 | **Difficulty** (how many machines come) | Easy (0.67x), Normal (1x), Hard (1.33x), Very Hard (2x), Insane (3x), Impossible (10x) |
 | **Time between cycles** | 3 to 10 minutes, 7 by default |
+| **Most machines at once** | 3,000, 4,000, 6,000 (default), 8,000, 10,000, 15,000 or 20,000 |
+
+KERNEL stops sending small machines while the most allowed are alive, and carries on as they die. Its heavy machines and
+Drones always come. More than 6,000 needs a fast computer, and in multiplayer everyone needs one.
 
 At 7 minutes the final cycle arrives at 56:00. Impossible puts thousands of machines on the map at once, so expect it
 to be hard on your computer too.
