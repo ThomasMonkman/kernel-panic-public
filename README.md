@@ -38,13 +38,14 @@ start the engine with `--vault "<the folder with maps and mods in it>"`.
 | Option | Choices |
 |---|---|
 | **Difficulty** (how many machines come) | Easy (0.67x), Normal (1x), Hard (1.33x), Very Hard (2x), Insane (3x), Impossible (10x) |
+| **Time until the first cycle** | the same as between cycles (default), or 2 to 30 minutes |
 | **Time between cycles** | 3 to 10 minutes, 7 by default |
 | **Most machines at once** | 3,000, 4,000, 6,000 (default), 8,000, 10,000, 15,000 or 20,000 |
 
 KERNEL stops sending small machines while the most allowed are alive, and carries on as they die. Its heavy machines and
 Drones always come. More than 6,000 needs a fast computer, and in multiplayer everyone needs one.
 
-At 7 minutes the final cycle arrives at 56:00. Impossible puts thousands of machines on the map at once, so expect it
+With the default times the first cycle arrives at 7:00 and the final one at 56:00. Impossible puts thousands of machines on the map at once, so expect it
 to be hard on your computer too.
 
 ## What you can take
