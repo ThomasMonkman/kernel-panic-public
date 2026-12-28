@@ -74,7 +74,7 @@ to be hard on your computer too.
 | **Shard** | a tougher Mote that slowly takes over from them |
 | **Mote Mother** | covers the swarm with a shield |
 | **Drone** | a flying gun platform |
-| **Lancer** | charges up, then hits one target very hard from long range |
+| **Lancer** | charges for 30 seconds, hits one experimental with a huge shot, then dies |
 | **Juggernaut** | a heavy laser, and a stream of missiles for your aircraft |
 | **Architect** | the biggest: three lasers, missiles, an EMP, and it prints more Motes |
 | **Stalker** | fast, and hunts anything shelling KERNEL's sites; it never joins the attack cycles |
